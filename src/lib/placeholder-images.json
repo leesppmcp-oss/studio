@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "outfit1",
+      "description": "A stylish woman in a beige trench coat and white pants, perfect for a cool day.",
+      "imageUrl": "https://images.unsplash.com/photo-1627577279474-b87fe8490617?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3b21hbiUyMGZhc2hpb258ZW58MHx8fHwxNzY4Mjg4MTQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman fashion"
+    },
+    {
+      "id": "outfit2",
+      "description": "A casual summer look with a floral dress and sandals.",
+      "imageUrl": "https://images.unsplash.com/photo-1496217590455-aa63a8350eea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzdW1tZXIlMjBkcmVzc3xlbnwwfHx8fDE3NjgyODYxNTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "summer dress"
+    },
+    {
+      "id": "outfit3",
+      "description": "A man wearing a smart casual outfit with a blue shirt and chinos.",
+      "imageUrl": "https://images.unsplash.com/photo-1635944201335-f9165880a0b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYW4lMjBmYXNoaW9ufGVufDB8fHx8MTc2ODMzMTI2OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man fashion"
+    },
+    {
+      "id": "outfit4",
+      "description": "Cozy winter outfit featuring a warm sweater and jeans.",
+      "imageUrl": "https://images.unsplash.com/photo-1611246539484-1f8e71d19ea5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3aW50ZXIlMjBmYXNoaW9ufGVufDB8fHx8MTc2ODM0Njg5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "winter fashion"
+    },
+    {
+      "id": "outfit5",
+      "description": "A professional look with a blazer and tailored trousers.",
+      "imageUrl": "https://images.unsplash.com/photo-1614890107637-fe96d74acf4b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxidXNpbmVzcyUyMGNhc3VhbHxlbnwwfHx8fDE3NjgzMjIxMjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "business casual"
+    },
+    {
+      "id": "outfit6",
+      "description": "Sporty attire with leggings and a tank top for a workout session.",
+      "imageUrl": "https://images.unsplash.com/photo-1645207803533-e2cfe1382f2c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhY3RpdmV3ZWFyfGVufDB8fHx8MTc2ODM3MjAyMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "activewear"
+    }
+  ]
 }
